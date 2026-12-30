@@ -15,3 +15,7 @@
 - [CG-25V A1 Hải Vương](cruisers/CG-25V-A1.md) — đã xác nhận.
 
 - [BCG-20V A1 Hải Đế](cruisers/BCG-20V-A1.md) — tuần dương hạm chiến đấu.
+
+## Thiết giáp hạm
+
+- [BBG-20V A1 Hải Bá](battleships/BBG-20V-A1.md).
