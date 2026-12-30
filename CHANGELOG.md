@@ -13,3 +13,5 @@
 - Thêm Hải Đế A1, cấu hình cuối, XP lưu 70.
 
 - Chốt Hải Bá A1: 5 Súng Ray III, Cannon Attack 320, chi phí 74134, XP 75.
+
+- Bổ sung Hải Long, Hải Lang, Hải Xà và Hải Phong A1 theo ảnh cuối; cập nhật danh mục và sitemap.
