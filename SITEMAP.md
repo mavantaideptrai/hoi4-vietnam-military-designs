@@ -23,3 +23,5 @@
 - [Hải Vương A1](navy/cruisers/CG-25V-A1.md): tuần dương hạm chống hạm.
 
 - [Hải Đế A1](navy/cruisers/BCG-20V-A1.md): tuần dương hạm chiến đấu.
+
+- [Hải Bá A1](navy/battleships/BBG-20V-A1.md).
