@@ -1,3 +1,5 @@
-# navy
+# Hải quân
 
-Chưa nhập hồ sơ.
+## Khu trục hạm
+
+- [DDG-30V A1 Hải Kiếm](destroyers/DDG-30V-A1.md) — đã xác nhận.
