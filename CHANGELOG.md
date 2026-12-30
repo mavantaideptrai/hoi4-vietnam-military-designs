@@ -9,3 +9,5 @@
 - Thêm Hải Thuẫn A1, XP lưu 45.
 
 - Thêm Hải Vương A1, XP lưu 70; ghi nhận giới hạn 2 Large VLS Bank theo người chơi.
+
+- Thêm Hải Đế A1, cấu hình cuối, XP lưu 70.
