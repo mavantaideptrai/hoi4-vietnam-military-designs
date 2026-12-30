@@ -11,3 +11,7 @@
 - [doctrines/](doctrines/README.md): học thuyết
 - [organization/](organization/README.md): tổ chức
 - [templates/](templates/design.md): mẫu hồ sơ
+
+## Hồ sơ thiết kế
+
+- [Hải Kiếm A1](navy/destroyers/DDG-30V-A1.md): khu trục hạm đa nhiệm.
