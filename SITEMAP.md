@@ -1,0 +1,13 @@
+# Sơ đồ repository
+
+- [AGENTS.md](AGENTS.md): quy tắc AI
+- [README.md](README.md): giới thiệu
+- [CATALOG.md](CATALOG.md): danh mục
+- [CHANGELOG.md](CHANGELOG.md): lịch sử
+- [army/](army/README.md): lục quân
+- [air-force/](air-force/README.md): không quân
+- [navy/](navy/README.md): hải quân
+- [divisions/](divisions/README.md): mẫu sư đoàn
+- [doctrines/](doctrines/README.md): học thuyết
+- [organization/](organization/README.md): tổ chức
+- [templates/](templates/design.md): mẫu hồ sơ
