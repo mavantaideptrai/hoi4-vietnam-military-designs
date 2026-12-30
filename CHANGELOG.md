@@ -11,3 +11,5 @@
 - Thêm Hải Vương A1, XP lưu 70; ghi nhận giới hạn 2 Large VLS Bank theo người chơi.
 
 - Thêm Hải Đế A1, cấu hình cuối, XP lưu 70.
+
+- Chốt Hải Bá A1: 5 Súng Ray III, Cannon Attack 320, chi phí 74134, XP 75.
