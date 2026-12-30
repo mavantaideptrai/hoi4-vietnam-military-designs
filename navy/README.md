@@ -3,3 +3,7 @@
 ## Khu trục hạm
 
 - [DDG-30V A1 Hải Kiếm](destroyers/DDG-30V-A1.md) — đã xác nhận.
+
+## Khinh hạm
+
+- [FFG-40V A1 Hải Vệ](frigates/FFG-40V-A1-Hai-Ve.md) — đã xác nhận.
