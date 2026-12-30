@@ -7,3 +7,5 @@
 - [FFG-40V A1 Hải Vệ](navy/frigates/FFG-40V-A1-Hai-Ve.md) — khinh hạm chống ngầm, đã xác nhận.
 
 - [FFG-40V A1 Hải Thuẫn](navy/frigates/FFG-40V-A1-Hai-Thuan.md) — phòng không, đã xác nhận.
+
+- [CG-25V A1 Hải Vương](navy/cruisers/CG-25V-A1.md) — tuần dương chống hạm, đã xác nhận.
