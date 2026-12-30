@@ -19,3 +19,5 @@
 - [Hải Vệ A1](navy/frigates/FFG-40V-A1-Hai-Ve.md): khinh hạm chống ngầm.
 
 - [Hải Thuẫn A1](navy/frigates/FFG-40V-A1-Hai-Thuan.md): khinh hạm phòng không.
+
+- [Hải Vương A1](navy/cruisers/CG-25V-A1.md): tuần dương hạm chống hạm.
