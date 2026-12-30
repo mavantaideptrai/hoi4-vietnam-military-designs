@@ -17,3 +17,5 @@
 - [Hải Kiếm A1](navy/destroyers/DDG-30V-A1.md): khu trục hạm đa nhiệm.
 
 - [Hải Vệ A1](navy/frigates/FFG-40V-A1-Hai-Ve.md): khinh hạm chống ngầm.
+
+- [Hải Thuẫn A1](navy/frigates/FFG-40V-A1-Hai-Thuan.md): khinh hạm phòng không.
