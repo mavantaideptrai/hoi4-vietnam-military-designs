@@ -25,3 +25,11 @@
 - [Hải Đế A1](navy/cruisers/BCG-20V-A1.md): tuần dương hạm chiến đấu.
 
 - [Hải Bá A1](navy/battleships/BBG-20V-A1.md).
+
+- [CVN-25V A1 Hải Long](navy/carriers/CVN-25V-A1.md) — tàu sân bay, 144 máy bay.
+
+- [SSN-40V A1 Hải Lang](navy/submarines/SSN-40V-A1.md) — tàu ngầm tấn công.
+
+- [SSGN-40V A1 Hải Xà](navy/submarines/SSGN-40V-A1.md) — tàu ngầm tên lửa, nhãn SSBN.
+
+- [KKG-40V A1 Hải Phong](navy/corvettes/KKG-40V-A1.md) — corvette chống hạm, điều khiển tự động.
