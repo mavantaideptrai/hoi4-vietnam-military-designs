@@ -19,3 +19,16 @@
 ## Thiết giáp hạm
 
 - [BBG-20V A1 Hải Bá](battleships/BBG-20V-A1.md).
+
+## Tàu sân bay
+
+- [CVN-25V A1 Hải Long](carriers/CVN-25V-A1.md) — tàu sân bay, 144 máy bay.
+
+## Tàu ngầm
+
+- [SSN-40V A1 Hải Lang](submarines/SSN-40V-A1.md) — tàu ngầm tấn công.
+- [SSGN-40V A1 Hải Xà](submarines/SSGN-40V-A1.md) — tàu ngầm tên lửa, nhãn SSBN.
+
+## Corvette
+
+- [KKG-40V A1 Hải Phong](corvettes/KKG-40V-A1.md) — corvette chống hạm, điều khiển tự động.
