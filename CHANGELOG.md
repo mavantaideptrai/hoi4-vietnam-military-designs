@@ -7,3 +7,5 @@
 - Thêm FFG-40V A1 Hải Vệ; lò phản ứng II; loại phòng thủ điểm chưa xác định.
 
 - Thêm Hải Thuẫn A1, XP lưu 45.
+
+- Thêm Hải Vương A1, XP lưu 70; ghi nhận giới hạn 2 Large VLS Bank theo người chơi.
