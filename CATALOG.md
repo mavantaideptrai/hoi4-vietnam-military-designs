@@ -1,3 +1,5 @@
 # Danh mục
 
-Chưa có hồ sơ thiết kế được xác nhận và nhập vào repo. Các đề xuất sẽ được đánh dấu riêng.
+## Hải quân
+
+- [DDG-30V A1 Hải Kiếm](navy/destroyers/DDG-30V-A1.md) — khu trục tàng hình 2030, đa nhiệm, đã xác nhận.
