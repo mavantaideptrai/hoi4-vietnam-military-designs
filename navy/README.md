@@ -7,3 +7,5 @@
 ## Khinh hạm
 
 - [FFG-40V A1 Hải Vệ](frigates/FFG-40V-A1-Hai-Ve.md) — đã xác nhận.
+
+- [FFG-40V A1 Hải Thuẫn](frigates/FFG-40V-A1-Hai-Thuan.md) — phòng không.
